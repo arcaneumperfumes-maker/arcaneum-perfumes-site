@@ -52,13 +52,13 @@
     },
     {
       "path": "assets/rex-noctis.webp",
-      "sha256": "96302fca251969ab6a3fff115434d28e1b996c93dbfd75bb53a40d9a98c128cf",
-      "bytes": 67518
+      "sha256": "e10d8ea5d54f356592a3a0e747cfb321f2d4ff59d3674ccbcfedaea537e0c39f",
+      "bytes": 94100
     },
     {
       "path": "assets/wild-sovereign.webp",
-      "sha256": "4b47290ba5eadd1b615e9be28a2f7aca35348e4ea8148b93ef9e2dc2aa251121",
-      "bytes": 95346
+      "sha256": "9561fab7cb8135803414e8442fa13987742c038c1252e12f5bc2dca329d5f37e",
+      "bytes": 132134
     },
     {
       "path": "assets/vesper-glass-signature.svg",
@@ -72,12 +72,12 @@
     },
     {
       "path": "assets/velvet-jade.webp",
-      "sha256": "418aa75155986b6170cf6a523482c8ffe6019eb13d6cd970f6cd43624db03faa",
-      "bytes": 2632
+      "sha256": "bda4f15516f2f686d4826824f7520cf6b4d5241cb31e132aa78fd6dc4f59bf1d",
+      "bytes": 118228
     }
   ],
   "repository": {
-    "sha256": "09f752460175ddf6159a8c77ef501f8fc53b3131c89999815c31472e6d935ac4",
+    "sha256": "e4a7463c3c7a784d2a560da0ded8ed6d47503d70846d223cdd5ed8f6cc67e431",
     "files": [
       {
         "path": "analytics.js",
@@ -89,27 +89,27 @@
       },
       {
         "path": "assets/crimson-grove.webp",
-        "sha256": "29c52057dda8b8550a54ab18dc2abc277cd171131518059f16a742611f77d65a"
+        "sha256": "10971456df28baf9244fa57c46e9ebb982a0d9c01385605d16580805b28d797c"
       },
       {
         "path": "assets/rex-noctis.webp",
-        "sha256": "96302fca251969ab6a3fff115434d28e1b996c93dbfd75bb53a40d9a98c128cf"
+        "sha256": "e10d8ea5d54f356592a3a0e747cfb321f2d4ff59d3674ccbcfedaea537e0c39f"
       },
       {
         "path": "assets/sovereign-tide.webp",
-        "sha256": "10491eb2e584b0c6ee5f8e54e16b7215bf5e6351b05fdae9a2abdb9f290c2e07"
+        "sha256": "0754b379b569add68a95f67699f0271ab576994aef12ea88a7a1fd3638236e01"
       },
       {
         "path": "assets/summer-nova.webp",
-        "sha256": "471ae485578f2ba808826ec206e41370e5925a48d2a960c2164c86a77f26f8c0"
+        "sha256": "cade8ef9b35eca221e886619aefae9c5251668e5f56e828162444a295c4341f5"
       },
       {
         "path": "assets/velvet-jade.webp",
-        "sha256": "418aa75155986b6170cf6a523482c8ffe6019eb13d6cd970f6cd43624db03faa"
+        "sha256": "bda4f15516f2f686d4826824f7520cf6b4d5241cb31e132aa78fd6dc4f59bf1d"
       },
       {
         "path": "assets/velvet-pulse.webp",
-        "sha256": "028fb93108edbe14496ac1cf00db2e46d2ef90c9342fe03c046920d19a8472e0"
+        "sha256": "2fd5d10481f309ef93f7ac8f9a4c23fe4238fecdbb86ef8ff9005818c7a53864"
       },
       {
         "path": "assets/vermillionaire-card-v20260819.webp",
@@ -120,6 +120,10 @@
         "sha256": "4e8863a88d6d82c3574c606c8640a36842343b28eeff51f124ed1ff9d83d30e4"
       },
       {
+        "path": "assets/vermillionaire.webp",
+        "sha256": "6b145e3e864bc1aaf61f245b9895b2276455a87f4a28b334db66ce5aac183e49"
+      },
+      {
         "path": "assets/vesper-glass-card-v20260819.webp",
         "sha256": "d08447b3016c0202cf44367c397ac836cbb5f02a33fdfd5341c4d3e9024eb2c5"
       },
@@ -128,8 +132,12 @@
         "sha256": "77caf1a47481a0f617e65e6876b17aa8a948f733f9fa47fee49cc099fdad8154"
       },
       {
+        "path": "assets/vesper-glass.webp",
+        "sha256": "010a1ef32dc63fe1d5df97dd854f7889a729aa0617348758dcb5e68832ce8f72"
+      },
+      {
         "path": "assets/wild-sovereign.webp",
-        "sha256": "4b47290ba5eadd1b615e9be28a2f7aca35348e4ea8148b93ef9e2dc2aa251121"
+        "sha256": "9561fab7cb8135803414e8442fa13987742c038c1252e12f5bc2dca329d5f37e"
       },
       {
         "path": "assets/wordmark.webp",
@@ -137,15 +145,15 @@
       },
       {
         "path": "fragrances/crimson-grove/index.html",
-        "sha256": "df7017a3785947827b17abf77fc24fd41f54cb957f3b1d4cd32095d018755790"
+        "sha256": "d06a54a815514ae79b05375f4177903f8b853eeca4df075fb085d7306ca12e92"
       },
       {
         "path": "fragrances/rex-noctis/index.html",
-        "sha256": "54f1e96a964d9073122cbf580082f0ca46dc4bfa6bc2488af427c0df705f99f3"
+        "sha256": "cb1ecc0e935dbcf3c182e0444d49985f957fc5a3e7497425b4eff2870943f58e"
       },
       {
         "path": "fragrances/sovereign-tide/index.html",
-        "sha256": "bf757a9ea9c28c3613b577ae1e017974d8bba59a5b2e1ba8c3a097da04e6f261"
+        "sha256": "dee643d8b2eabdd8e381eb670a4755ab6bc68cca38cc397182f7d6a824b0f022"
       },
       {
         "path": "fragrances/story.css",
@@ -157,31 +165,31 @@
       },
       {
         "path": "fragrances/summer-nova/index.html",
-        "sha256": "4dc000b3d7d0fcfa5280046ccad37d095912b1883692a59a09e3146d545a00e6"
+        "sha256": "c4a2f9e28fe95e18b520a170510c6b5a658631d86eaa0ff81113f7e8463c3797"
       },
       {
         "path": "fragrances/velvet-jade/index.html",
-        "sha256": "4ae1b776f4fe7b581f8ed14bd8b74fdb7ee46215a0ef8b073156e27ad261d78a"
+        "sha256": "4f4fda629200632b5dc314fecbbf2528abe6cffbe6bc820cd340d055f8adba39"
       },
       {
         "path": "fragrances/velvet-pulse/index.html",
-        "sha256": "b56ed01bde3497af5dd65d8b79f9a9b932c2a0eba372e20e9e5c1cccdbfe9b64"
+        "sha256": "8ca627ccd77defbdaba4c2682fbc9b791bc6ef78c6a95deb62315021d4ff865c"
       },
       {
         "path": "fragrances/vermillionaire/index.html",
-        "sha256": "462dcd141333ef40b6bfddbdf81ad2cb94a030de4ee2bfebbcf786380bc51500"
+        "sha256": "3a5b8c3ddbaab271280f489b2d85209e226f29e1e5b9e4960ac2677acd370a6e"
       },
       {
         "path": "fragrances/vesper-glass/index.html",
-        "sha256": "fab5acd34cd6e6ee67b70b1709e0f4dab4eb7ea3130c933923604dd993ccf4ee"
+        "sha256": "e004d46da710f56d879bd402750fdb0489867762c1dc8d58f3ead7546cdb5399"
       },
       {
         "path": "fragrances/wild-sovereign/index.html",
-        "sha256": "7e6c8922dc4220f4f009bde30b12d53a6322adb172fe0623376d23a51f591467"
+        "sha256": "22823a47ebb05c2dc240e4f82e3590e0a6b59f2b3ef30dd95d2cff2a3e533443"
       },
       {
         "path": "index.html",
-        "sha256": "ad8cc6be53123f4f6b9fa5ee650b14cbca9e5e365ae3f706bf5d2e1d5664c1cc"
+        "sha256": "4e7b13a7108a9304cb727a27a2d85a6fcfc662592b42de4f8b88706d834fb5fe"
       },
       {
         "path": "privacy.html",
